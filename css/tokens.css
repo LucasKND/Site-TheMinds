@@ -1,0 +1,29 @@
+:root {
+  /* Vite-inspired dark */
+  --color-bg: #1b1b1f;
+  --color-bg-elevated: #232329;
+  --color-surface: #2a2a31;
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-border-strong: rgba(255, 255, 255, 0.14);
+  --color-text: #f6f6f7;
+  --color-text-muted: #9ca3af;
+  --color-text-dim: #6b7280;
+  /* Accent — roxo Vite (#646cff) + compatível com marca */
+  --color-accent: #646cff;
+  --color-accent-soft: #818cf8;
+  --color-accent-glow: rgba(100, 108, 255, 0.45);
+  --color-amber: #eab308;
+  --font-heading: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-pill: 9999px;
+  --header-height: 4rem;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --max-w: 72rem;
+}
