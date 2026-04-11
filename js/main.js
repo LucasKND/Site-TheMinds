@@ -8,10 +8,12 @@
   window.initScrollReveal = function () {
     if (prefersReducedMotion()) return;
 
-    var section = document.querySelector('.why-choose');
-    if (!section) return;
+    var sections = document.querySelectorAll('.why-choose, .packages, .faq, .site-footer');
+    if (!sections.length) return;
     if (typeof IntersectionObserver === 'undefined') {
-      section.classList.add('is-visible');
+      sections.forEach(function (section) {
+        section.classList.add('is-visible');
+      });
       return;
     }
 
@@ -29,7 +31,9 @@
       }
     );
 
-    observer.observe(section);
+    sections.forEach(function (section) {
+      observer.observe(section);
+    });
   };
 
   document.addEventListener("DOMContentLoaded", function () {

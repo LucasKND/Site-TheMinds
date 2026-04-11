@@ -19,9 +19,15 @@
           <a class="site-logo" href="#home" aria-label="Início">
             <img class="site-logo__image" src="Logo-The-Minds.png" alt="The Minds" />
           </a>
-          <nav class="site-nav" aria-label="Principal">
+          <button class="site-header__toggle" type="button" aria-expanded="false" aria-controls="main-navigation" aria-label="Abrir menu">
+            <span class="site-header__toggle-line"></span>
+            <span class="site-header__toggle-line"></span>
+            <span class="site-header__toggle-line"></span>
+          </button>
+          <nav id="main-navigation" class="site-nav" aria-label="Principal">
             <a class="site-nav__link" href="#home">Início</a>
             <a class="site-nav__link" href="#servicos">Serviços</a>
+            <a class="site-nav__link" href="#faq">FAQ</a>
             <a class="site-nav__link" href="#consultoria">Consultoria</a>
             <a class="site-nav__link" href="#nichos">Nichos</a>
           </nav>
@@ -120,13 +126,13 @@
           <div class="container">
             <div class="why-choose__head">
               <p class="why-choose__eyebrow">
-                <span id="whyChooseRotating" class="why-choose__eyebrow-text">+15 anos de experiência</span>
-                <span class="why-choose__cursor" aria-hidden="true">|</span>
+                <span class="why-choose__rotating">
+                  <span id="whyChooseRotating" class="why-choose__eyebrow-text"></span>
+                  <span id="whyChooseCursor" class="why-choose__cursor" aria-hidden="true">|</span>
+                </span>
               </p>
               <h2 id="why-choose-title" class="why-choose__title">Por que escolher a The Minds</h2>
-              <p class="why-choose__subtitle">
-                Somos brasileiros nos EUA, com atendimento em português e entrega completa para quem quer crescer no mercado americano.
-              </p>
+             
             </div>
 
             <div class="why-choose__grid">
@@ -166,10 +172,181 @@
           </div>
         </section>
 
-        <div id="servicos" class="nav-anchor" tabindex="-1" aria-hidden="true"></div>
+        <section id="servicos" class="packages" aria-labelledby="packages-title">
+          <div class="container">
+            <div class="packages__intro">
+              <p class="packages__eyebrow">Pacotes e planos</p>
+              <h2 id="packages-title" class="packages__title">Você escolhe como começar e a gente mostra como crescer</h2>
+            </div>
+
+            <div class="packages__grid">
+              <article class="package-card">
+                <div>
+                  <p class="package-card__eyebrow">Pílulas digitais</p>
+                  <h3 class="package-card__title">Serviços rápidos para começar com velocidade</h3>
+                  <p class="package-card__text">
+                    Ideal para resolver uma necessidade pontual, testar nossa metodologia ou lançar sua primeira campanha sem compromisso.
+                  </p>
+                </div>
+                <ul class="package-card__list">
+                  <li>Serviço avulso</li>
+                  <li>Indicado para quem está começando</li>
+                  <li>Entrega única</li>
+                  <li>Suporte não incluso</li>
+                </ul>
+                <div>
+                  <p class="package-card__examples-title">Exemplos de pílulas:</p>
+                  <ul class="package-card__examples">
+                    <li>Criação de logotipo</li>
+                    <li>Site institucional simples</li>
+                    <li>Campanha pontual no Instagram ou Google</li>
+                    <li>Setup de WhatsApp com automações</li>
+                    <li>CRM com funil básico</li>
+                  </ul>
+                </div>
+                <div class="package-card__footer">
+                  <a class="btn btn--primary" href="#consultoria">Quero uma pílula digital</a>
+                </div>
+              </article>
+
+              <article class="package-card package-card--featured">
+                <div>
+                  <p class="package-card__eyebrow">Packs estruturados</p>
+                  <h3 class="package-card__title">Combinações prontas para uma presença digital sólida</h3>
+                  <p class="package-card__text">
+                    Pacotes com entrega estratégica e integração entre branding, conteúdo e performance para resultados consistentes.
+                  </p>
+                </div>
+                <ul class="package-card__list">
+                  <li>Combinação estratégica</li>
+                  <li>Quem quer estrutura sem fidelidade</li>
+                  <li>Entrega em 30–60 dias</li>
+                  <li>Suporte por projeto</li>
+                </ul>
+                <div>
+                  <p class="package-card__examples-title">Exemplos de packs:</p>
+                  <ul class="package-card__examples">
+                    <li>Logo + Site + Instagram + Integrações</li>
+                    <li>Site + Google + Meta Ads + Blog + Automação</li>
+                    <li>Conteúdo contínuo com SEO local e redes sociais</li>
+                  </ul>
+                </div>
+                <div class="package-card__footer">
+                  <a class="btn btn--primary" href="#consultoria">Ver opções de packs</a>
+                </div>
+              </article>
+
+              <article class="package-card">
+                <div>
+                  <p class="package-card__eyebrow">Planos estratégicos</p>
+                  <h3 class="package-card__title">Marketing estruturado com acompanhamento mensal</h3>
+                  <p class="package-card__text">
+                    Ideal para quem busca crescimento previsível, suporte contínuo e uma operação digital que funciona no piloto automático.
+                  </p>
+                </div>
+                <ul class="package-card__list">
+                  <li>Execução mensal + consultoria</li>
+                  <li>Quem busca crescimento constante</li>
+                  <li>Mensal (recorrente)</li>
+                  <li>Suporte não incluso</li>
+                </ul>
+                <div>
+                  <p class="package-card__examples-title">Exemplos de pílulas:</p>
+                  <ul class="package-card__examples">
+                    <li>Consultoria + execução</li>
+                    <li>Campanhas otimizadas mês a mês</li>
+                    <li>Conteúdo, anúncios, SEO, CRM e automações</li>
+                    <li>Relatórios, análises e reuniões estratégicas</li>
+                  </ul>
+                </div>
+                <div class="package-card__footer">
+                  <a class="btn btn--primary" href="#consultoria">Quero um plano estratégico</a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="faq" aria-labelledby="faq-title">
+          <div class="container">
+            <div class="faq__intro">
+              <p class="faq__eyebrow">Perguntas frequentes</p>
+              <h2 id="faq-title" class="faq__title">Dúvidas comuns sobre nossos serviços</h2>
+            </div>
+            <div class="faq__list">
+              <details class="faq__item">
+                <summary class="faq__question">
+                  <span class="faq__question-text">Atendem só empresas grandes?</span>
+                  <svg class="faq__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="6,9 12,15 18,9"></polyline>
+                  </svg>
+                </summary>
+                <div class="faq__answer">
+                  <p>De forma alguma. A maioria dos nossos clientes começou pequeno como você.</p>
+                </div>
+              </details>
+              <details class="faq__item">
+                <summary class="faq__question">
+                  <span class="faq__question-text">Posso contratar só o site ou só os anúncios?</span>
+                  <svg class="faq__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="6,9 12,15 18,9"></polyline>
+                  </svg>
+                </summary>
+                <div class="faq__answer">
+                  <p>Sim! Temos opções avulsas para cada necessidade.</p>
+                </div>
+              </details>
+              <details class="faq__item">
+                <summary class="faq__question">
+                  <span class="faq__question-text">Vocês fazem tudo mesmo?</span>
+                  <svg class="faq__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="6,9 12,15 18,9"></polyline>
+                  </svg>
+                </summary>
+                <div class="faq__answer">
+                  <p>Sim. Branding, site, conteúdo, anúncios, CRM, automações e suporte estratégico.</p>
+                </div>
+              </details>
+              <details class="faq__item">
+                <summary class="faq__question">
+                  <span class="faq__question-text">A consultoria é gratuita mesmo?</span>
+                  <svg class="faq__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="6,9 12,15 18,9"></polyline>
+                  </svg>
+                </summary>
+                <div class="faq__answer">
+                  <p>100%. Queremos entender seu negócio antes de indicar qualquer solução.</p>
+                </div>
+              </details>
+            </div>
+          </div>
+        </section>
+
+        <div id="faq" class="nav-anchor" tabindex="-1" aria-hidden="true"></div>
+
         <div id="consultoria" class="nav-anchor" tabindex="-1" aria-hidden="true"></div>
         <div id="nichos" class="nav-anchor" tabindex="-1" aria-hidden="true"></div>
       </main>
+
+      <footer class="site-footer">
+        <div class="container site-footer__grid">
+          <div class="site-footer__brand">
+            <a class="site-footer__logo" href="#home" aria-label="Início">
+              <img src="Logo-The-Minds.png" alt="The Minds" />
+            </a>
+          </div>
+          <div class="site-footer__block site-footer__block--center">
+            <p class="site-footer__label">Contact Us</p>
+            <p class="site-footer__line">(833) 400-0913</p>
+            <p class="site-footer__line">team@theminds.co</p>
+          </div>
+          <div class="site-footer__block site-footer__block--end">
+            <p class="site-footer__label">Follow Us</p>
+            <p class="site-footer__line">@theminds.mkt</p>
+            <p class="site-footer__line">/themindsdigital</p>
+          </div>
+        </div>
+      </footer>
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.2/lib/anime.min.js"></script>
@@ -180,6 +357,7 @@
       document.addEventListener('DOMContentLoaded', function () {
         var phrases = ['+15 anos de experiência', 'Consultoria sob medida', 'Conteúdo estratégico'];
         var element = document.getElementById('whyChooseRotating');
+        var cursor = document.getElementById('whyChooseCursor');
         var phraseIndex = 0;
         var charIndex = 0;
         var isDeleting = false;
@@ -188,6 +366,12 @@
         var pauseAfterTyping = 1400;
         var pauseAfterDeleting = 700;
 
+        function updateCursor() {
+          if (!element || !cursor) return;
+          var width = element.getBoundingClientRect().width;
+          cursor.style.left = width + 'px';
+        }
+
         function updateText() {
           if (!element) return;
           var current = phrases[phraseIndex];
@@ -195,6 +379,7 @@
           if (!isDeleting) {
             charIndex = Math.min(charIndex + 1, current.length);
             element.textContent = current.slice(0, charIndex);
+            updateCursor();
             if (charIndex === current.length) {
               isDeleting = true;
               setTimeout(updateText, pauseAfterTyping);
@@ -204,6 +389,7 @@
           } else {
             charIndex = Math.max(charIndex - 1, 0);
             element.textContent = current.slice(0, charIndex);
+            updateCursor();
             if (charIndex === 0) {
               isDeleting = false;
               phraseIndex = (phraseIndex + 1) % phrases.length;
@@ -214,7 +400,39 @@
           }
         }
 
-        setTimeout(updateText, 600);
+        updateText();
+
+        var spotlightCards = document.querySelectorAll('.package-card, .why-choose__card');
+        spotlightCards.forEach(function (card) {
+          card.addEventListener('mousemove', function (event) {
+            var rect = card.getBoundingClientRect();
+            var x = event.clientX - rect.left;
+            var y = event.clientY - rect.top;
+            card.style.setProperty('--spot-x', x + 'px');
+            card.style.setProperty('--spot-y', y + 'px');
+          });
+        });
+
+        var menuToggle = document.querySelector('.site-header__toggle');
+        var mainNav = document.getElementById('main-navigation');
+        if (menuToggle && mainNav) {
+          menuToggle.addEventListener('click', function () {
+            var expanded = this.getAttribute('aria-expanded') === 'true';
+            this.setAttribute('aria-expanded', String(!expanded));
+            this.classList.toggle('open');
+            mainNav.classList.toggle('open');
+          });
+
+          mainNav.querySelectorAll('.site-nav__link').forEach(function (link) {
+            link.addEventListener('click', function () {
+              if (mainNav.classList.contains('open')) {
+                mainNav.classList.remove('open');
+                menuToggle.classList.remove('open');
+                menuToggle.setAttribute('aria-expanded', 'false');
+              }
+            });
+          });
+        }
       });
     </script>
   </body>
